@@ -1,4 +1,5 @@
 
+using Unity.Behavior;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -9,6 +10,11 @@ public class PlayerController : MonoBehaviour
     PlayerInput _playerInput;
 
     private float _y;
+    
+    BehaviorGraphAgent _behaviorGraphAgent;
+    
+    PredictBallAction _predictBallAction;
+    GoToPredictedAction _goToPredictedAction;
 
 
     private void Awake()
@@ -20,7 +26,8 @@ public class PlayerController : MonoBehaviour
     {
         if (_isBot)
         {
-            
+            _behaviorGraphAgent = GetComponent<BehaviorGraphAgent>();
+            _behaviorGraphAgent.Graph.Start();
         }
     }
 
@@ -63,6 +70,5 @@ public class PlayerController : MonoBehaviour
     public void PredictBall(Rigidbody2D b)
     {
         Debug.Log("Balls");
-        PredictBall(b);
     }
 }

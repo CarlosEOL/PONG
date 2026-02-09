@@ -550,6 +550,7 @@ MonoBehaviour:
   m_Graph: {fileID: 8361132175597244720, guid: 03690646088339c45b85ecdfb842c323, type: 2}
   m_BlackboardVariableOverridesList:
   - rid: 5301655063443800064
+  - rid: 5301655063443800347
   m_OriginalGraph: {fileID: 0}
   m_IsInitialised: 0
   m_IsStarted: 0
@@ -564,6 +565,14 @@ MonoBehaviour:
           m_Value1: 0
         Name: Self
         m_Value: {fileID: 374763120}
+    - rid: 5301655063443800347
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1884802617632776395
+          m_Value1: 2750334629277069203
+        Name: Ball
+        m_Value: {fileID: 119266183}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
