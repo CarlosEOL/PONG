@@ -1,5 +1,4 @@
 
-using System;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -12,9 +11,17 @@ public class PlayerController : MonoBehaviour
     private float _y;
 
 
-    private void Start()
+    private void Awake()
     {
         _playerInput = new PlayerInput();
+    }
+
+    private void Start()
+    {
+        if (_isBot)
+        {
+            
+        }
     }
 
     private void OnEnable()
@@ -44,17 +51,18 @@ public class PlayerController : MonoBehaviour
         {
             HandlePlayerInput(_y);
         }
-        else
-        {
-            // Bot Behavior Tree
-        }
     }
 
     void HandlePlayerInput(float inputValue)
     {
         if (inputValue == 0f) return;
         
-        transform.position += new Vector3(inputValue * _speed * Time.deltaTime, 0f, 0f);
+        transform.position += new Vector3(0f, inputValue * _speed * Time.deltaTime, 0f);
     }
-    
+
+    public void PredictBall(Rigidbody2D b)
+    {
+        Debug.Log("Balls");
+        PredictBall(b);
+    }
 }

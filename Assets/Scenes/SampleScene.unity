@@ -224,7 +224,7 @@ GameObject:
   - component: {fileID: 119266185}
   - component: {fileID: 119266184}
   m_Layer: 0
-  m_Name: Dot
+  m_Name: Ball
   m_TagString: Ball
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -393,6 +393,7 @@ GameObject:
   - component: {fileID: 374763122}
   - component: {fileID: 374763121}
   - component: {fileID: 374763124}
+  - component: {fileID: 374763125}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Player
@@ -534,6 +535,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   _isBot: 1
   _speed: 5
+--- !u!114 &374763125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374763120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: 8361132175597244720, guid: 03690646088339c45b85ecdfb842c323, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 5301655063443800064
+  m_OriginalGraph: {fileID: 0}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 5301655063443800064
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 374763120}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

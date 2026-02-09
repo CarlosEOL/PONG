@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class BallPhysics : MonoBehaviour
 {
-    [SerializeField] private Rigidbody2D _rb;
+    [SerializeField] public Rigidbody2D _rb;
     [SerializeField] private float _speed;
     
     float _xVelocity;
