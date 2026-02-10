@@ -10,25 +10,11 @@ public class PlayerController : MonoBehaviour
     PlayerInput _playerInput;
 
     private float _y;
-    
-    BehaviorGraphAgent _behaviorGraphAgent;
-    
-    PredictBallAction _predictBallAction;
-    GoToPredictedAction _goToPredictedAction;
 
 
     private void Awake()
     {
         _playerInput = new PlayerInput();
-    }
-
-    private void Start()
-    {
-        if (_isBot)
-        {
-            _behaviorGraphAgent = GetComponent<BehaviorGraphAgent>();
-            _behaviorGraphAgent.Graph.Start();
-        }
     }
 
     private void OnEnable()
@@ -70,5 +56,10 @@ public class PlayerController : MonoBehaviour
     public void PredictBall(Rigidbody2D b)
     {
         Debug.Log("Balls");
+    }
+
+    public float GetSpeed()
+    {
+        return _speed;
     }
 }
